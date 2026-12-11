@@ -1,0 +1,14 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & linter caches
+.pytest_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+.vscode/
+.idea/

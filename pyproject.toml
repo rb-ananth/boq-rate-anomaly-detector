@@ -1,0 +1,16 @@
+[project]
+name = "boq-rate-anomaly-detector"
+version = "1.0.0"
+description = "Quantity Surveying & Procurement Risk anomaly detection with SHAP audit explainability"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

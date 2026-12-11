@@ -1,0 +1,31 @@
+{
+  "dataset": {
+    "train_rows": 3600,
+    "eval_rows": 2400,
+    "eval_anomalies": 123,
+    "eval_anomaly_rate": 0.0512,
+    "feature_count": 9
+  },
+  "models": {
+    "rule_baseline": {
+      "precision_at_50": 0.96,
+      "precision_at_100": 0.94,
+      "pr_auc": 0.9545,
+      "roc_auc": 0.9983
+    },
+    "isolation_forest": {
+      "precision_at_50": 1.0,
+      "precision_at_100": 0.94,
+      "pr_auc": 0.9199,
+      "roc_auc": 0.9925
+    },
+    "local_outlier_factor": {
+      "precision_at_50": 0.64,
+      "precision_at_100": 0.81,
+      "pr_auc": 0.7035,
+      "roc_auc": 0.9921
+    }
+  },
+  "best_model_by_pr_auc": "rule_baseline",
+  "audit_queue_size": 250
+}
